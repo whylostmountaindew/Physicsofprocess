@@ -1,9 +1,13 @@
 import telebot
 from telebot import types
 from datetime import datetime
+from dotenv import load_dotenv
+import os
+
 
 # === Токен ===
-TOKEN = "7262588407:AAFVD7S2tAHD8Xe7EV3KfuN-KEm-PwteVUM"
+load_dotenv()
+TOKEN = os.getenv("BOT_TOKEN")
 bot = telebot.TeleBot(TOKEN)
 
 # === СБП ===
